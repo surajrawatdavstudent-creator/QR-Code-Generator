@@ -2,6 +2,10 @@
 
 A Python command-line tool that turns a URL into a PNG QR code.
 
+![Scannable QR code for example.com](media/example-qr.svg)
+
+Sample output for `https://example.com`.
+
 ## Run locally
 
 From the repository directory, run:
