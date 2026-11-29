@@ -1,54 +1,16 @@
 # QR Code Generator
 
-A simple Python application that generates QR codes from user-provided URLs using the `qrcode` library.
+A Python command-line tool that turns a URL into a PNG QR code.
 
-## 🚀 Features
+## Run locally
 
-- Generate QR codes from any URL
-- Save the QR code as a PNG image
-- Fast and easy to use
-- Beginner-friendly Python project
-
-## 🛠 Technologies Used
-
-- Python
-- url
-- Pillow
-
-## 📦 Installation
-
-Clone the repository:
+From the repository directory, run:
 
 ```bash
-git clone https://github.com/surajrawatdavstudent-creator/QR-Code-Generator.git
-```
-
-Install the required package:
-
-```bash
-pip install qrcode[pil]
-```
-
-## ▶️ Usage
-
-Run the program:
-
-```bash
+python -m pip install -r requirements.txt
 python Project.py
 ```
 
-Enter any URL when prompted, and the QR code will be generated and saved as `qrcode.png`.
+Enter a URL such as `https://example.com`. The script writes `qrcode.png` in the current directory. Scan it with a phone to check the destination. Each run replaces the previous PNG in that directory.
 
-## 📂 Project Structure
-
-```
-QR-Code-Generator/
-│── Project.py
-│── README.md
-```
-## 👨‍💻 Author
-**Suraj Singh**
-
----
-
-⭐ If you found this project useful, consider giving it a star!
+[Python script](Project.py) · [Dependency](requirements.txt)

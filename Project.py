@@ -1,7 +1,17 @@
-import qrcode
-url = input("Enter you url :").strip()
-file_path = "C:\\Users\\suraj\\OneDrive\\Documents\\Python Prac\\qrcode.png"
+from pathlib import Path
 
-img = qrcode.make(url)
-img.save(file_path)
-print("Your QR Code is Genrated Sucessfully!")
+import qrcode
+
+
+def main():
+    url = input("Enter a URL: ").strip()
+    if not url:
+        raise SystemExit("Enter a URL to generate a QR code.")
+
+    output = Path("qrcode.png")
+    qrcode.make(url).save(output)
+    print(f"Saved QR code to {output.resolve()}")
+
+
+if __name__ == "__main__":
+    main()
